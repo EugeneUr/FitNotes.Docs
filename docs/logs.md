@@ -1,27 +1,16 @@
-﻿Here you will find all your completed Workouts and allow you to add historical ones.
+# Logs
 
-![logsTop](img/logsTop.png)
+Open <strong class="fn-action fn-calendar">Logs</strong> to browse your workout history. Tap **Today** to return to the current date.
 
-1. Will start the process of adding a historical workout.
+## Choose a calendar view
 
-2. Will display your workout logs in a list format
+Tap <strong class="fn-action fn-gear">Settings</strong> in the Logs toolbar and use **Log View** to choose how you browse workouts.
 
-3. Will center the calendar on todays date.
-    
-Swipe Right             |  Swipe Left
-:-------------------------:|:-------------------------:
-![logsSwipeRight](img/logsSwipeRight.png)   |  ![logsSwipeLeft](img/logsSwipeLeft.png)
+- **Continuous Scroll** lets you scroll through workouts across months.
+- **Single Date** shows only the workouts for the day you select on the calendar.
 
-Swipe Right:  
-1\. **GO!**  
-Will start this workout with the exact same values.
+In the same settings, choose **Week Starts On** and turn on **Show Week Numbers** to see the week of the year beside each row. Week numbers are off by default. You can also toggle **Show Day Circle** and **Show Category Dots**.
 
-2\. **SaveAs**  
-Will allow you to add this workout to a workout definition as WOD or save it as a brand new Workout definition.
+## Add a missing workout
 
-Swipe Left:  
-1\. **Delete**  
-Deletes this workout. 
-
-2\. **Rename**  
-Allows you to rename this Workout.  
+If you forgot to log a session, select its date, tap <strong class="fn-action fn-plus">Add Workout</strong>, and choose **Add Completed Workout**. To record a session as you train, choose **Start Active Workout** instead.

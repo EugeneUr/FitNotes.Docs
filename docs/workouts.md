@@ -1,42 +1,23 @@
-﻿Here you will find all your workouts and compose new ones.  
+# Workouts
 
-FitNotes comes preloaded with two workouts to get your started but adding new ones is simple and easy.
+Open <strong class="fn-action fn-clipboard">Workouts</strong> and use <strong class="fn-action fn-search">Search Workouts</strong> to find a saved workout, or tap <strong class="fn-action fn-runner">Quick Go!</strong> to start with an empty workout and add exercises as you go.
 
-![workoutTops](img/workoutsTop.png)
+## Start a saved workout
 
-1. Will start the process of creating a new workout.
+Swipe right on a workout and tap <strong class="fn-action fn-runner">GO!</strong>. If it contains more than one session, tap <strong class="fn-action fn-pick">Pick</strong> to choose which one to start.
 
-2. Will start a new workout without any exercises.
+To organize your routines, use <strong class="fn-action fn-plus">Add Workout Group</strong>, then <strong class="fn-action fn-plus">Add Workout Template</strong> in the group. For example, you could keep your upper-body and lower-body routines in a single strength training group. Swipe left on a workout to <strong class="fn-action fn-copy">Copy</strong> it or <strong class="fn-action fn-folder">Move</strong> it to another group.
 
-3. Will allow reordering the workouts.
+## Track training volume
 
-Swipe Right             |  Swipe Left
-:-------------------------:|:-------------------------:
-![workoutSwipeRight](img/workoutsSwipeRight.png)   |  ![workoutSwipeLeft](img/workoutsSwipeLeft.png)
+The **Training Volume** bar at the top of an active workout shows completed volume divided by planned volume. FitNotes multiplies weight by reps for each working set and warm-up set. Exercises that track only time or distance don't contribute.
 
-Swipe Right:  
-1\. **GO!**  
-Will immediately start this workout.
+For example, three sets of 10 reps at 50 lb give you a planned volume of 1,500 lb. Mark the first set **Done** and the bar shows **500 / 1,500 lb**. Failed and unfinished sets still count toward the plan, but only finished sets marked **Done** count toward completed volume.
 
-2\.  **Pick**  
-Shows a list of all **WOD**, upon selection the workout will start immediately.  
+Tap <strong class="fn-action fn-hide">Hide completed sets</strong> beside **Finish Workout** to focus on the sets you have left. Tap <strong class="fn-action fn-eye">Show completed sets</strong> to see them again.
 
-!!! note
-    This option only shows up for Workouts with more than one **WOD**
+## Review your workout
 
-3\. **Explore**  
-Shows analytics about this workouts.
+When you finish, check the summary for new personal records, [exercise goal progress](exercises.md#exercise-goals), and a comparison with your previous session. If you use exercise rules, the summary can suggest targets for next time.
 
-Swipe Left:  
-1\. **Delete**  
-Deletes this workout definition.  
-
-!!! note
-    All your completed workouts will not be affected.  
-
-
-2\. **Rename**  
-Allows you to rename this Workout definition.  
-
-3\. **Share**  
-Displays a screen which will allow you to share this workout.
+Starting or repeating a workout keeps its set layout. To change where the initial weights and reps come from, see [Continue Exercises From](settings.md#continue-exercises-from).

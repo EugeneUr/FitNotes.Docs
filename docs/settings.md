@@ -1,4 +1,4 @@
-﻿**Settings** can be selected from the app's bottom toolbar. You can configure your app's visuals and metrics, manage data, or contact FitNotes.
+<strong class="fn-action fn-gear">Settings</strong> can be selected from the app's bottom toolbar. You can configure your app's visuals and metrics, manage data, or contact FitNotes.
 
 ## Rest Timer
 
@@ -24,94 +24,43 @@ Default: **NO**
 
 ## Units
 
-**1\. Weight**  
-Select the unit system for recording weight.  
-Default: **Imperial (lbs)**
-
-**2\. Distance**  
-Select the unit system for recording distance.  
-Default: **Imperial (miles)**
+Choose **Weight**, **Distance**, and **Size** for your lifts, cardio, and body measurements. Check these settings before importing a CSV. Changing units does not convert all historical entries.
 
 ## Keyboard
 
-!!! note
-    This feature requires Fitnotes PRO.
-
-**1\. Use PRO keyboard**  
-Indicates if the PRO keyboard should be used for data input.  
-Default: **YES**
-
-**2\. Keypad on Left**  
-Indicates if the PRO keyboard should be left or right oriented.  
-Default: **YES**
+Turn on **Use PRO Keyboard** for the FitNotes keypad. Adjust **Reps Delta**, **Weight Delta**, **Distance Delta**, and **Time Delta** to control how much each tap increases or decreases a value.
 
 ## Workout Data Entry
 
-**1\. Default Sets**  
-The default number of sets to add when adding a new exercise to a workout.  
-Default: **5**
+**Default Sets** starts at 5 for exercises that track reps. Other exercises start with one set. **Default Reps** starts at 7 and **Default Time** at 5 minutes. These defaults apply when FitNotes has no saved values to use.
 
-**2\. Default Reps**  
-The default number of reps to set a set when adding a new exercise to a workout.  
-Default: **7**
+### Continue Exercises From
 
-**3\. Default Time**  
-The default time to set time based exercises to when adding a new exercise to a workout.  
-Default: **5min**
+Choose how FitNotes fills in an exercise when you add or replace it.
 
-**4\. Continue With Last Workout Values**  
-Indicates if a new workout should continue with values from a similary previous workout.  
-Default: **YES**
+- **Workout Template** uses the first matching exercise with working sets in the applicable templates. This is the default for new users.
+- **Last Performed** copies working sets, warm-ups, rest time, and notes from the last completed exercise. If only a completed set is available, FitNotes repeats its values.
+- **Personal Record** repeats the record set's values across the default number of sets.
+- **None** goes directly to your defaults.
 
-## Workout Data Export 
+If your preferred source has no values, FitNotes checks **Last Performed**, **Workout Template**, then **Personal Record**, skipping the source it already tried. If none has values, FitNotes uses the defaults.
 
-**1\. Restore Default Exercises**  
-Restores the default exercies. Your created exercises will not be affected.
+When you start or repeat a saved workout, **None** and **Workout Template** keep the copied values. **Last Performed** and **Personal Record** can update working sets when data is available and the exercise has no progression rules.
 
-**2\. Restore Default Workouts**  
-Restores the default workouts. Your completed and created workouts will not be affected.
+## Workout Data Export
 
-**3\. Export Workouts to CSV**  
-Exports all your completed workouts to a CSV file format. 
-
-**4\. Export Exercises to CSV**  
-Export your entire Exercise catalog to a CSV file format. 
-
-**5\. Export Data**  
-Export your entire data to a FitNotes readable file format.
-
-**6\. Export as CSV To E-Mail**  
-Upon each workout completion exports that workouts data as CSV and mails it to the provided list.
-
-!!! note
-    This feature requires PRO version
+See [Managing your data](data.md) to back up FitNotes, export workouts or exercise definitions, and import CSV or FNW files.
 
 ## Style
 
-**1\. Color Scheme**  
-Allows to customize the color theme of FitNotes.
+- **Language** changes the iPhone app immediately. Choose **System Default** to follow iOS. This choice stays on the device and doesn't sync to Apple Watch or transfer with backups.
+- **Color Scheme** lets you search for a theme. Use **Appearance** to choose light or dark mode.
+- **Screen Always On** keeps the screen awake while FitNotes is active.
 
-**2\. Week Starts On**  
-Indicates which day the Calendar should start on.  
-Default: **Sunday**
-
-**3\. Screen Always On**  
-Indicates if the screens should remain on while FitNotes is active.  
-Default: **NO**
+For the first day of the week, week numbers, and calendar display options, tap <strong class="fn-action fn-gear">Settings</strong> in [Logs](logs.md#choose-a-calendar-view).
 
 ## About Us
 
-**1\. Contact Us**  
-Opens an email form to send feedback to [support@fitnotes.info](mailto:support@fitnotes.info).
+Use **Contact Us** to email [support@fitnotes.info](mailto:support@fitnotes.info). **Send Data For Diagnostics** includes your data for troubleshooting.
 
-**2\. Send Data For Diagnostics**  
-Sends your data for diagnostics to [support@fitnotes.info](mailto:support@fitnotes.info).
-
-**3\. FitNotes Store**  
-Opens the in-app Store to either buy or restore **FitNotes PRO**.
-
-**4\. Documentation**  
-Opens the documentation website [fitnotes.info](http://www.fitnotes.info/).
-
-**5\. Rate Us**  
-Opens a screen to leave a review for **FitNotes**.
+Open **FitNotes Store** to buy or restore FitNotes PRO. You can also open **Documentation**, select **Rate Us**, or read the **Privacy Policy**. Check the version number here when reporting a problem.

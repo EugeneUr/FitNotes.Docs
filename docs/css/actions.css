@@ -1,0 +1,51 @@
+/* Labels stay readable when masks are unavailable. */
+.fn-action {
+    font-weight: bold;
+}
+
+@supports (mask-image: none) or (-webkit-mask-image: none) {
+    .fn-action::before,
+    .fn-next::after {
+        content: "";
+        display: inline-block;
+        width: 1.1em;
+        height: 1.1em;
+        margin-right: 0.2em;
+        vertical-align: -0.15em;
+        background-color: currentColor;
+        -webkit-mask: var(--icon) center / contain no-repeat;
+        mask: var(--icon) center / contain no-repeat;
+    }
+
+    .fn-next::before {
+        content: none;
+    }
+
+    .fn-next::after {
+        margin: 0 0 0 0.1em;
+    }
+}
+
+.fn-runner { --icon: url("../img/runner.svg"); }
+.fn-plus { --icon: url("../img/plus.svg"); }
+.fn-pick { --icon: url("../img/pick.svg"); }
+.fn-copy { --icon: url("../img/copy.svg"); }
+.fn-folder { --icon: url("../img/folder.svg"); }
+.fn-trash { --icon: url("../img/trash.svg"); }
+.fn-star { --icon: url("../img/star.svg"); }
+.fn-favorite { --icon: url("../img/favorite.svg"); }
+.fn-search { --icon: url("../img/search.svg"); }
+.fn-gear { --icon: url("../img/gear.svg"); }
+.fn-calendar { --icon: url("../img/calendar.svg"); }
+.fn-clipboard { --icon: url("../img/clipboard.svg"); }
+.fn-dumbbell { --icon: url("../img/dumbbell.svg"); }
+.fn-chart { --icon: url("../img/chart.svg"); }
+.fn-line { --icon: url("../img/line.svg"); }
+.fn-pie { --icon: url("../img/pie.svg"); }
+.fn-table { --icon: url("../img/table.svg"); }
+.fn-clock { --icon: url("../img/clock.svg"); }
+.fn-clear { --icon: url("../img/clear.svg"); }
+.fn-share { --icon: url("../img/share.svg"); }
+.fn-eye { --icon: url("../img/eye.svg"); }
+.fn-hide { --icon: url("../img/hide.svg"); }
+.fn-next { --icon: url("../img/next.svg"); }

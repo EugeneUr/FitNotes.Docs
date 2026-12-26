@@ -1,13 +1,18 @@
 site_name: FitNotes Documentation
 theme: readthedocs
+extra_css:
+    - css/actions.css
 markdown_extensions:
     - admonition
 
 nav:
-- Home: 'index.md'
-- Workouts: 'workouts.md'
-- Exercises: 'exercises.md'
-- Logs: 'logs.md'
-- Settings: 'settings.md'
-- Managing Your Data: 'data.md'
-- Release Notes: 'release-notes.md'
+  - Home: index.md
+  - App tabs:
+      - Workouts: workouts.md
+      - Exercises: exercises.md
+      - Logs: logs.md
+      - Explore: explore.md
+      - Settings: settings.md
+  - Reference:
+      - Managing Your Data: data.md
+      - Release Notes: release-notes.md

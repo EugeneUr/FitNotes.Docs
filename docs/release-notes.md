@@ -1,3 +1,26 @@
+## v3.5.4
+
+- Track completed and planned [training volume](workouts.md#track-training-volume) as you finish sets.
+- Browse [Logs](logs.md) across months or focus on a single date. You can also show week numbers.
+- Choose your app language in [Settings → Style](settings.md#style).
+- Charts remember your date range, including custom dates.
+- When adding or replacing an exercise, FitNotes [checks other saved values](settings.md#continue-exercises-from) if your preferred source is unavailable.
+- [CSV imports](data.md#import-a-file) accept older files with decimal commas. FNW imports match records by ID and save changes together.
+
+## v3.5.1–3.5.3
+
+The Exercises tab is back. These updates also fixed problems with data migration, workout colors, starting values, copying workouts, adding sets, deleting workout data, and saving workouts with identical start and end times to Apple Health.
+
+## v3.5.0
+
+- Review personal records, goal progress, training volume comparisons, and suggestions in the workout summary.
+- Set [exercise goals](exercises.md#exercise-goals) and review their history.
+- Select pie slices and filter charts by date. Measurement charts skip missing entries.
+- Import compatible workout CSV files and see import progress by data type.
+- Search color schemes and manage custom measurements from a workout's Measurements screen.
+
+## Earlier release highlights
+
 ## v2.9.0 Release:
 
 NEW: Personal Records! We have added the notion of personal records and back filled that data. 

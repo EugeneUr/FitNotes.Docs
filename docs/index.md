@@ -1,8 +1,10 @@
-# FitNotes for iOS Documentation
+# FitNotes for iOS
 
-Welcome to the documentation for FitNotes on iOS.
+[Start a workout](workouts.md) or [add a completed session](logs.md#add-a-missing-workout) you missed. To prepare for your next session, [set an exercise goal](exercises.md#exercise-goals) or [choose where starting values come from](settings.md#continue-exercises-from).
 
-Here you will find resources to help you get the most out of FitNotes and your workouts.
+- [Explore your progress](explore.md) with charts for workouts, exercises, and measurements.
+- [Customize FitNotes](settings.md) to adjust timers, units, and language.
+- [Manage your data](data.md) to create a backup or import workout logs.
+- [Read the release notes](release-notes.md) for changes through v3.5.4.
 
-If you have any questions or suggestions please email us at [support@fitnotes.info](mailto:support@fitnotes.info).
-
+For help or suggestions, email [support@fitnotes.info](mailto:support@fitnotes.info).
